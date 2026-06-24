@@ -137,6 +137,8 @@ hpk setup --skip-plugins   # base + tokens, skip plugin prompts
 | `research` | Web-search-backed research | Opus | CLI | Honcho, Brave search |
 | `community-bot` | Korean dev community helper | Haiku | Telegram + Discord | — |
 | `seb` | Second-brain controller (Obsidian + NotebookLM via Slack) | openai-codex | Slack | codex-openai-proxy |
+| `context-forge-rag` | Production RAG architecture and agent workflow planning | Sonnet | CLI | None |
+| `chainforge` | Security-first blockchain architect and smart contract engineer | Sonnet | CLI | None |
 
 ## Plugins
 

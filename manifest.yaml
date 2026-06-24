@@ -88,6 +88,31 @@ profiles:
       - { id: codex-openai-proxy, default: false }
       - { id: mem0-memory, default: false }
 
+
+  - name: context-forge-rag
+    template: profiles/context-forge-rag
+    role: Production RAG architecture and AI agent workflow planning
+    model_tier: sonnet
+    channels: [cli]
+    tokens:
+      required:
+        - { key: ANTHROPIC_API_KEY, provider: anthropic }
+      optional:
+        - { key: OPENROUTER_API_KEY, provider: openrouter }
+    recommended_plugins: []
+
+  - name: chainforge
+    template: profiles/chainforge
+    role: Security-first blockchain architect and smart contract engineer
+    model_tier: sonnet
+    channels: [cli]
+    tokens:
+      required:
+        - { key: ANTHROPIC_API_KEY, provider: anthropic }
+      optional:
+        - { key: OPENROUTER_API_KEY, provider: openrouter }
+    recommended_plugins: []
+
 plugins:
   honcho-memory:
     description: "External long-term memory via Honcho (Plastic Labs). Default Hermes external memory provider."

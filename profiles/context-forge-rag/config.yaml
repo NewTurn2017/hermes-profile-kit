@@ -1,0 +1,23 @@
+# Hermes profile config - context-forge-rag
+
+model:
+  default: anthropic/claude-sonnet-4-6
+
+auxiliary:
+  default: anthropic/claude-haiku-4-5
+
+terminal:
+  backend: local
+
+tools:
+  enabled:
+    - file
+    - shell
+    - web_search
+    - web_fetch
+  disabled:
+    - image_generation
+    - voice
+
+display:
+  tool_preview_length: 140
